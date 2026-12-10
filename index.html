@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>跨境出海工具箱与海外社媒防关联实操导航 | Cross-Border Cloud &amp; 2FA Resource Hub</title>
+  <meta name="description" content="开源整理的跨境电商、独立站与海外社媒矩阵实操导航：涵盖免注册 2FA 动态验证码生成、Firstmail/Outlook 邮局一键查入口、Cookie 互转、静态住宅 ISP 选型以及 IG/FB/TikTok/Telegram/Line 账号安全运维指南。">
+  <link rel="canonical" href="https://longxin11.github.io/">
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://longxin11.github.io/#website",
+      "url": "https://longxin11.github.io/",
+      "name": "Cross-Border Cloud, Antidetect & 2FA Developer Hub | 跨境出海技术与工具导航",
+      "inLanguage": [
+        "zh-CN",
+        "en"
+      ]
+    },
+    {
+      "@type": "ItemList",
+      "name": "Essential Cross-Border Operations & Security Resources",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Online 2FA / TOTP Live Code Generator",
+          "url": "https://haacc.com/tools/2fa"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Global Webmail Login Finder (Firstmail / Outlook / GMX)",
+          "url": "https://haacc.com/tools/webmail"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Batch Account & Credential Delimiter Parser",
+          "url": "https://haacc.com/tools/parser"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "JSON / Netscape Cookie Format Converter",
+          "url": "https://haacc.com/tools/cookie"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "Card BIN & 3DS Country Inspector",
+          "url": "https://haacc.com/tools/bin"
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "Instagram Aged & 2FA Accounts Hub",
+          "url": "https://haacc.com/buy/instagram"
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "name": "Facebook Ads & Business Accounts Hub",
+          "url": "https://haacc.com/buy/facebook"
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "name": "TikTok Cross-Border Shop & Creator Accounts",
+          "url": "https://haacc.com/buy/tiktok"
+        },
+        {
+          "@type": "ListItem",
+          "position": 9,
+          "name": "Telegram TData / Aged Accounts Hub",
+          "url": "https://haacc.com/buy/telegram"
+        },
+        {
+          "@type": "ListItem",
+          "position": 10,
+          "name": "Static Residential ISP Proxy Nodes",
+          "url": "https://haacc.com/buy/static-proxy"
+        }
+      ]
+    }
+  ]
+}</script>
+  <style>
+    :root { --bg:#0b1120; --card:#111827; --border:#1f2937; --text:#f3f4f6; --muted:#9ca3af; --accent:#f97316; --accent2:#38bdf8; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"PingFang SC","Microsoft YaHei",sans-serif; background:var(--bg); color:var(--text); line-height:1.65; }
+    .wrap { max-width:1080px; margin:0 auto; padding:40px 20px 72px; }
+    .hero { background:linear-gradient(135deg,#111827 0%,#1e293b 100%); border:1px solid var(--border); border-radius:20px; padding:36px 32px; margin-bottom:32px; }
+    .tag { display:inline-block; background:rgba(249,115,22,.15); color:var(--accent); font-size:13px; font-weight:600; padding:4px 12px; border-radius:999px; margin-bottom:12px; }
+    h1 { font-size:28px; line-height:1.3; margin-bottom:12px; }
+    .lead { color:var(--muted); font-size:15.5px; max-width:860px; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:12px; margin-top:22px; }
+    .btn { display:inline-block; padding:10px 20px; border-radius:10px; font-weight:600; font-size:14px; text-decoration:none; transition:.15s; }
+    .btn-primary { background:var(--accent); color:#fff; }
+    .btn-outline { border:1px solid #334155; color:var(--text); background:#0f172a; }
+    h2 { font-size:20px; margin:32px 0 16px; padding-left:12px; border-left:4px solid var(--accent); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(310px,1fr)); gap:16px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:20px; display:flex; flex-direction:column; justify-content:space-between; }
+    .card h3 { font-size:16.5px; margin-bottom:8px; color:#fff; }
+    .card p { font-size:13.8px; color:var(--muted); margin-bottom:14px; }
+    .card a { color:var(--accent2); text-decoration:none; font-size:14px; font-weight:600; }
+    .card a:hover { text-decoration:underline; }
+    .nav-links { display:flex; flex-wrap:wrap; gap:10px; margin-top:12px; }
+    .pill { background:#1e293b; border:1px solid #334155; color:#e2e8f0; padding:6px 14px; border-radius:999px; font-size:13px; text-decoration:none; }
+    .pill:hover { border-color:var(--accent); color:#fff; }
+    footer { margin-top:48px; padding-top:24px; border-top:1px solid var(--border); font-size:13px; color:var(--muted); display:flex; flex-wrap:wrap; justify-content:space-between; gap:12px; }
+    footer a { color:var(--muted); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <span class="tag">Open-Source Cross-Border Ops Directory · Updated 2026-12-10</span>
+      <h1>跨境出海免费工具箱 &amp; 海外社媒矩阵基础设施导航</h1>
+      <p class="lead">面向跨境电商卖家、DTC 独立站投手与全球化社媒运营团队的技术书签站。精选纯本地离线 2FA 动态验证码生成器、海外卡密邮局一键识别、Cookie 格式转换、纯净静态住宅 IP 以及主流海外社媒耐用账号选型指南。</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://haacc.com/">进入远航跨境主站 (haacc.com) →</a>
+        <a class="btn btn-outline" href="https://haacc.com/tools/2fa">免费在线 2FA 动态码生成</a>
+        <a class="btn btn-outline" href="https://nnacc.com/">NNACC 社媒主页连通性检测台</a>
+      </div>
+    </header>
+
+    <h2>一、 跨境人高频免登录在线工具箱（纯前端安全运算）</h2>
+    <div class="grid">
+      <article class="card">
+        <div>
+          <h3>🔐 2FA / TOTP 批量动态验证码生成器</h3>
+          <p>支持单条或批量粘贴「账号|密码|2FA密钥」自动提取 Base32 密钥并实时刷新 30 秒六位动态口令，适合 FB / IG / X / TikTok 团队首登。</p>
+        </div>
+        <a href="https://haacc.com/tools/2fa">立即打开 2FA 生成器 →</a>
+      </article>
+      <article class="card">
+        <div>
+          <h3>📧 海外邮箱网页登录入口一键查询</h3>
+          <p>输入邮箱后缀自动匹配 Firstmail、Notletters、Outlook/Hotmail、Rambler、GMX、Mail.ru 官方收信地址与 IMAP 端口配置。</p>
+        </div>
+        <a href="https://haacc.com/tools/webmail">查询海外邮局入口 →</a>
+      </article>
+      <article class="card">
+        <div>
+          <h3>🧩 卡密智能分列解析 &amp; 🍪 Cookie 互转</h3>
+          <p>自动识别竖线、冒号、双横杠混乱卡密并分列导出；一键将 Netscape 文本 Cookie 转换为指纹浏览器标准 JSON 数组格式。</p>
+        </div>
+        <div>
+          <a href="https://haacc.com/tools/parser">卡密分列工具 →</a> &nbsp;·&nbsp; <a href="https://haacc.com/tools/cookie">Cookie 转换器 →</a>
+        </div>
+      </article>
+      <article class="card">
+        <div>
+          <h3>💳 虚拟信用卡 BIN 卡头归属地查询</h3>
+          <p>快速核验 6~8 位 Visa / MasterCard 卡头（如美区与港区商务卡段）的发卡国、卡级别与 3DS / AVS 账单适配场景。</p>
+        </div>
+        <a href="https://haacc.com/tools/bin">免费查询 BIN 卡段 →</a>
+      </article>
+      <article class="card">
+        <div>
+          <h3>📡 IG / FB / TikTok / X 账号状态批量检测</h3>
+          <p>免登录在线核验海外社媒公开主页连通性、封禁/限流状态与存活情况，方便批量巡检品牌矩阵号健康度。</p>
+        </div>
+        <div>
+          <a href="https://haacc.com/tools/check/instagram">IG 查活</a> · <a href="https://haacc.com/tools/check/facebook">FB 查活</a> · <a href="https://haacc.com/tools/check/tiktok">TK 查活</a> · <a href="https://haacc.com/tools/check/x">X 查活</a>
+        </div>
+      </article>
+      <article class="card">
+        <div>
+          <h3>🌐 纯净静态住宅代理 IP &amp; 全球接码</h3>
+          <p>一机一码独享原生 ISP 静态住宅代理（低至 $0.08 起）与 180+ 国家短期/长租短信及 $0.01 邮箱验证码接收。</p>
+        </div>
+        <div>
+          <a href="https://haacc.com/proxy-shop">静态住宅 IP →</a> &nbsp;·&nbsp; <a href="https://haacc.com/sms-shop">全球短信接码 →</a>
+        </div>
+      </article>
+    </div>
+
+    <h2>二、 八大海外社媒耐用账号与跨境基础设施专区</h2>
+    <div class="grid">
+      <article class="card">
+        <div>
+          <h3>📸 Instagram 老号 / 年代号与在线挑用户名</h3>
+          <p>覆盖美日台港欧多地区真实年份 IG 老号、带原邮与 2FA 耐用号及 Threads 联动矩阵号，支持购买前在线自选心仪用户名。</p>
+        </div>
+        <a href="https://haacc.com/buy/instagram">浏览 Instagram 选号专区 →</a>
+      </article>
+      <article class="card">
+        <div>
+          <h3>📘 Facebook 耐用老号 / 解限广告户 / BM</h3>
+          <p>实名绿标抗封号、多地区耐用年份老号、商城号与商务管理平台（BM）投放底座，适配独立站与跨境B2B获客。</p>
+        </div>
+        <a href="https://haacc.com/buy/facebook">浏览 Facebook 账号专区 →</a>
+      </article>
+      <article class="card">
+        <div>
+          <h3>🎵 TikTok 满月老白号 / 千粉直播橱窗号</h3>
+          <p>美区、英区、东南亚本土满月白号与自然流千粉带货号，搭配对应地区原生静态住宅 IP 解决短视频零播放问题。</p>
+        </div>
+        <a href="https://haacc.com/buy/tiktok">浏览 TikTok 跨境专区 →</a>
+      </article>
+      <article class="card">
+        <div>
+          <h3>✈️ Telegram 成品老号 / TData 协议号 &amp; Line 成品号</h3>
+          <p>高权重半年以上各国实卡老号、桌面端直登 TData 以及日本/台湾/东南亚外贸私域必备的 Line 耐用成品号批发。</p>
+        </div>
+        <div>
+          <a href="https://haacc.com/buy/telegram">Telegram 专区 →</a> &nbsp;·&nbsp; <a href="https://haacc.com/market/line">Line 成品号 →</a>
+        </div>
+      </article>
+      <article class="card">
+        <div>
+          <h3>🐦 X (Twitter) 年份老号 &amp; 📬 海外耐用邮箱</h3>
+          <p>2012~2024 真实年份 X 老号（开启 2FA 防冻结），以及 Gmail、Outlook/Hotmail、Firstmail 一手耐用初始邮箱。</p>
+        </div>
+        <div>
+          <a href="https://haacc.com/buy/twitter-x">Twitter(X) 专区 →</a> &nbsp;·&nbsp; <a href="https://haacc.com/buy/email-accounts">海外邮箱专区 →</a>
+        </div>
+      </article>
+      <article class="card">
+        <div>
+          <h3>🎮 Steam 多国区初始邮箱号 &amp; 社媒自助涨粉</h3>
+          <p>带 Firstmail/Notletters 一手初始邮箱的 Steam 国区/美区/港区/海区账号，以及 IG/TK/TG/YT 全天候自助粉丝互动增长。</p>
+        </div>
+        <div>
+          <a href="https://haacc.com/buy/steam">Steam 专区 →</a> &nbsp;·&nbsp; <a href="https://haacc.com/marketing/order">社媒自助涨粉 →</a>
+        </div>
+      </article>
+    </div>
+
+    <h2>三、 跨境防封与自动化增长实战教程精选</h2>
+    <div class="nav-links">
+      <a class="pill" href="https://longxin11.github.io/guides/antidetect-proxy.html">指纹浏览器 + 静态住宅 IP 防关联 SOP</a>
+      <a class="pill" href="https://longxin11.github.io/guides/2fa-webmail-login.html">海外老号首登 2FA 与初始邮箱防风控手册</a>
+      <a class="pill" href="https://haacc.com/blog/adspower-fingerprint-browser-multi-account-anti-ban-guide">AdsPower 多账号防关联实操教程</a>
+      <a class="pill" href="https://haacc.com/blog/bitbrowser-static-residential-proxy-setup-guide">比特浏览器代理 IP 配置指南</a>
+      <a class="pill" href="https://haacc.com/blog/morelogin-cloud-phone-tiktok-zero-views-fix-guide">TikTok 零播放破局与云手机配置</a>
+      <a class="pill" href="https://haacc.com/blog/gologin-dolphin-anty-global-antidetect-guide">Dolphin{anty} 与 GoLogin 投手选型</a>
+      <a class="pill" href="https://haacc.com/blog/vultr-cloud-elevenlabs-ai-tiktok-growth-guide">Vultr 海外云主机 + ElevenLabs AI 配音</a>
+      <a class="pill" href="https://haacc.com/blog/gmail-recovery-email-confirm-guide">Gmail 辅助邮箱验证登录教程</a>
+      <a class="pill" href="https://haacc.com/blog">阅读全部 60+ 篇跨境实战教程 →</a>
+    </div>
+
+    <footer>
+      <div>&copy; 2026 Cross-Border Cloud &amp; Security Resource Hub · Powered by <a href="https://haacc.com/">HAACC (远航跨境)</a></div>
+      <div>
+        <a href="https://longxin11.github.io/sitemap.xml">Sitemap</a> ·
+        <a href="https://haacc.hashnode.dev/">Hashnode Blog</a> ·
+        <a href="https://gist.github.com/longxin11/b4779d119b6f2669326e7c992b43496a">Developer Gist Index</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
